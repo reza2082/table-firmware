@@ -1,9 +1,9 @@
 {
-  "version": "3.2.30",
+  "version": "3.2.27",
   "systemType": "RigNegar",
-  "file": "firmware-3.2.30.enc",
-  "encSize": 1439664,
-  "plainSize": 1439152,
-  "plainSha256": "ad09b0a222d9a435bf1223ad614aed490c3685a4350b45f3f2db39eb2e2f813b",
-  "sig": "PWgTOHDvGMorfaWM52UzZ6m3+La852cyrA+8tV8glyEpbR7+SWPmntPwUSUBTKApbgSmDTJLuZFRjsbIXdCbSPK9HC5ThYNn+B6xZ3ctYsUYzhcmg0c5QgDJMDtIZbJH8iqxY8NOP+0SIO+u+JaKRZTz3RUb6fr78EnfIadhufXs3TmnQgwi0g0nhHjth2H5SYHJ1zyGCBgCUbzQ3AwwLRvW33uw7STwH4qyOzwwZ7UUzqSHcbSrbRYCUJ6zbFicD1/pmuoVRZ7daU8QxAe3YCwEDEM2V/a1BDL71WFok4TV2lGEPcBlKSkMJiWA5xNOBXdupu7iRmwPOx8wtj3IEh78MxCi7dtSyax3HDwdtJqatrmyiDCFWSgVQCB5GT2nPhQO9UH5MoZIdDOQqVsGbi5TYslbUi1HXgf+x+krxSvFDw8DDKNquZspwwQmGF74yDkW//uSksiPmoFiPVPkm5/k54VbjB0F46Jv4zI2qtD3+VgFq37dHw3FVppHsWOH"
+  "file": "firmware-3.2.27.enc",
+  "encSize": 1413520,
+  "plainSize": 1413008,
+  "plainSha256": "89c6a239187e1a74653401e2bb6f8db8780d1b65debdeb04e3bff98419921a5b",
+  "sig": "MO+gnOJe7m2wJZZfUlIpArHTHKbtUKmkBS5F1MG6chzllmfhHtKaWnQD/QKI/PC9lYCJ4cpYQwLoe3yRHd1E6oO5F2PlsFOcsQ8+9Qq8v6LBGAhO9yHa50rdONAfjhX/TpVZG/fCKZfl5huT4meQud+UMz/PU+8LaB5tTa40vo+siIe2bruzvXmLh5G0XxIIdS5bd1KM5Ud9qKmaXVHhT69ZYlB9/NDlQUNKaA7LxlfoPQwWVxbrjjMfuESOVyw5Jy4WS0zKZMa9s8UkMHLSzfLxiqbs9kedt8IxtHYeuULUkVfoRLU+qzEPQaeAhhwTJQgXgzfOz4fEJ9HHfeJf4UbyA0ZTtqOv0KtOFrE3IrdtMyV/FZEllbhNrcMgtiSQmF5uWz+Z5e1Pt7O8KnqMlWiW+/3ZJCu7Ju9v+9OhgcL7+N/lGFOYvZ5Fk0Rj2Kf3k/lELmDkQmMQ0EXOzup2kiw6GGJjoqMbQNtHxUF/75YFqAMtnWUOhr0KbvqHGOWf"
 }
