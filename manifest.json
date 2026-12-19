@@ -1,9 +1,9 @@
 {
-  "version": "3.2.27",
+  "version": "3.2.28",
   "systemType": "RigNegar",
-  "file": "firmware-3.2.27.enc",
+  "file": "firmware-3.2.28.enc",
   "encSize": 1418464,
   "plainSize": 1417952,
-  "plainSha256": "e8e575d640de6949c3ad2db179ea4bbaf8db52112ab521da382ddddcf67ae522",
-  "sig": "jRWSGxWzBl8py0/Fw87q3lN57O/++40KaNdcdG94KG/XpwcLQA5ls6gV5xr87aKuA7n4YOH5WDQghy3aGBm2EsGh0JakUxYJB9ET3S+k+Qhkmr/FtWpFPamC4EeAb3O6MN7dUW/8X2QFV2+1s0wC/Ka7MhnNC8Rkot4tYjvELzISOseM8hJRmkWRGWWRBHJdBEHbMT9JfS7CYym5mrVJrqmKLr+By3/fv4Ml208jxKHd08yMAgUp95D+736wVB/6pnuQxgQnTwXJqBpAHhV933fFZOqSceufZ9R0l9EnLbsCMZ89g0HMWrCjjzSTc2fOeuKwQKpsctdmddTLd07mGorgoKHj/VjboY7ZD3KJ9TGRx1myKkp5ZVsLfS+HmogzwZ8AZlEf/RQKDny84mHFy9k/j8/NT6urRE82S5Hg3PP86QRFcO9MHE1DiDuF++5g2lAPV9s94qfbKdVqz20BQ8wZZf3oaDF8jQzQore8nnKnyZM/34Cx/p7ErBSVZwJT"
+  "plainSha256": "7de6b76dd51793e4a401c0f44954e0f5df5b011beef31e02b5b8f6442fe1e528",
+  "sig": "P+bO3j4SBJMzS2HnUlFyYzI18ME0A5aJy+8RwL5GPUKpjkJDIZjAQPatudJmxQcQVqiR2D/y3dPDVhed26HddJZL4/ek4aPaRZmUhE2LnLee7O48A67A76DlBQWIbT1krR/EZIUL9Om96g9eYSFDrlxGkogQj7ISPKp/ULi7aa0WmxVC9mFzluxaT1Xtw2vpvW8ppJY2RJVvy0tXPxk1v513JGj7Lvmpzc+ozSLPFzxtOiPa46IVPWkJlfCg7Zdig3sXto++jbWTz2hmZncZbUgqe5Z2UynR0+eyBTLufo/XkHGLW/+I/k0G5ELQKMU+/AqZUVs775FEU1RD346tIFao73SS/8gVOTmHKcVv8ZS/xOzpcl/MP2LSMbP6b16+78LqYpvvfDmT0xNEtjsuizZjw2aXxmNLZbJTs+d+CKKe90ITXciOssHDG4bjPLnjhSSJ1GgghExdDxNeEtSuKfaslBq5dli3uEtUmNq4TYb/LFxHf576bNs8M+XQ37Cp"
 }
