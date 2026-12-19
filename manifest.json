@@ -1,9 +1,9 @@
 {
-  "version": "3.2.28",
+  "version": "3.2.29",
   "systemType": "RigNegar",
-  "file": "firmware-3.2.28.enc",
-  "encSize": 1418464,
-  "plainSize": 1417952,
-  "plainSha256": "7de6b76dd51793e4a401c0f44954e0f5df5b011beef31e02b5b8f6442fe1e528",
-  "sig": "P+bO3j4SBJMzS2HnUlFyYzI18ME0A5aJy+8RwL5GPUKpjkJDIZjAQPatudJmxQcQVqiR2D/y3dPDVhed26HddJZL4/ek4aPaRZmUhE2LnLee7O48A67A76DlBQWIbT1krR/EZIUL9Om96g9eYSFDrlxGkogQj7ISPKp/ULi7aa0WmxVC9mFzluxaT1Xtw2vpvW8ppJY2RJVvy0tXPxk1v513JGj7Lvmpzc+ozSLPFzxtOiPa46IVPWkJlfCg7Zdig3sXto++jbWTz2hmZncZbUgqe5Z2UynR0+eyBTLufo/XkHGLW/+I/k0G5ELQKMU+/AqZUVs775FEU1RD346tIFao73SS/8gVOTmHKcVv8ZS/xOzpcl/MP2LSMbP6b16+78LqYpvvfDmT0xNEtjsuizZjw2aXxmNLZbJTs+d+CKKe90ITXciOssHDG4bjPLnjhSSJ1GgghExdDxNeEtSuKfaslBq5dli3uEtUmNq4TYb/LFxHf576bNs8M+XQ37Cp"
+  "file": "firmware-3.2.29.enc",
+  "encSize": 1418608,
+  "plainSize": 1418096,
+  "plainSha256": "0d9a2c089bd477a680c4d8717b2c71505ca62f52e6a38260b0c7d1d9f703a43c",
+  "sig": "H1gpsgXD6Tap5cis+8bUUxhKPlTDuy8DEZ5ByYBstnKUxR0bIuev/2exB/tRH+ug9dv2nl/uRSHJqOIaz2Zjavg3581aC+4hqFxJ1MHaK4Cf+qCrjULJZMYls+PTD1pRbpEnSJBqsFs4eLHsYdVi00+OIiX6rCXuSzI9e0AKJM9OCyj1EhEYHe8GUj3nq2+o7IkN6o5ERdvA+DWDcfIrhLdQmHnEBumca6kqpZDZNo3wkW2GsrAS5a8t1kmLKal64OQRrI5RmCmJUNZikLpxcKj72g4bADcpkBrKR3Tznn+tLaLZBpsFHJWI6WB5FR9xkLYDON3DTyHYlxLH7gqm342VP/9APFZwqmFZ3/zznf1/saWR9tzJVWhpQaOZj3k4aDXuNqvMEUTUmcFqXjHMWpP2rxsRJ3kBKc13/Ed86NS2hnz++ZYPce2vNq67rwVNJLGjhZIkuti6gr8qfI7UkdQ7np4wdbxCypxjBMZkMb4iEX9LOAl1GQ78O8Ukfk22"
 }
